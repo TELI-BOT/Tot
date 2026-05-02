@@ -26,7 +26,7 @@ async def reply_number(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update.message.reply_text(msg)
 
-app = ApplicationBuilder().token("YOUR_BOT_TOKEN").build()
+app = ApplicationBuilder().token("8781226190:AAEJMWDJ_ei1DevHWV6N1iICnqDFK3xS_sc").build()
 
 app.add_handler(CommandHandler("start", start))
 app.add_handler(MessageHandler(filters.TEXT, reply_number))
